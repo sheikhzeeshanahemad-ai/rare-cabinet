@@ -1,0 +1,6 @@
+{
+  "name": "Rare Cabinet",
+  "description": "Curated luxury sunglasses, automatic timepieces, and full-grain leather purses with custom filtering, wishlist, and secure checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
